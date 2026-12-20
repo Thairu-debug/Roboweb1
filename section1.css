@@ -1,0 +1,74 @@
+.section-1{
+  margin-top: 33px;
+  border: solid;
+  border-width: 1px;
+  border-radius: 20px;
+  background-color: white;
+}
+
+.upper{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border-bottom: solid;
+border-width: 1px;
+}
+
+.seg-2{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 10px;
+
+
+}
+
+.robo-icon2{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+width: 40px;
+height: 40px;
+border: solid;
+border-width: 1px;
+margin-right: 10px;
+border-radius: 6px;
+ background-color: aliceblue;
+}
+
+.icon-robo{
+
+}
+
+.info-1{
+line-height: 5px;
+}
+
+.seg-3{
+
+}
+
+.subseg{
+ display: flex;
+ flex-direction: row;
+gap: 10px;
+border: solid;
+border-width: 1px;
+border-radius: 10px;
+padding: 3px 5px;
+background-color: rgb(239, 237, 237);
+margin-right: 8px;
+
+}
+
+.seg-4{
+  display: block;
+  flex: 0 0 100%;
+   color: turquoise;
+  padding-left: 10px;
+}
+
+
